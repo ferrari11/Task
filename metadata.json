@@ -1,0 +1,6 @@
+{
+  "name": "TaskSheet — Quản Lý Công Việc & Đồng Bộ Google Sheets",
+  "description": "Bảng quản lý công việc theo dõi ngày bắt đầu, ngày kết thúc, nhắc hạn tự động, checklist hoàn thành và đồng bộ dữ liệu thời gian thực với Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
